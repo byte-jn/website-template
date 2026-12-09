@@ -49,6 +49,11 @@ auth.json
 .aws/
 .ssh/
 .gnupg/
+# Beispiel- und Vorlagedateien ohne echte Werte bleiben erlaubt
+!*.example
+!*.example.*
+!*.sample
+!*.template
 
 # ===== Allgemein: Cache =====
 .cache/
