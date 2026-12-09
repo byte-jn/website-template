@@ -8,6 +8,20 @@ dist/
 .vercel/
 .netlify/
 
+# ===== Sprache: javascript =====
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+build/
+coverage/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.eslintcache
+.parcel-cache/
+
 # ===== Allgemein: Geheimnisse (niemals committen) =====
 .env
 .env.*
@@ -42,25 +56,4 @@ temp/
 *.tmp
 *.temp
 *.bak
-*.swp
-*~
 *.log
-.DS_Store
-Thumbs.db
-desktop.ini
-.claude/settings.local.json
-.claude/worktrees/
-
-# ===== Sprache: javascript =====
-npm-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-.pnpm-store/
-build/
-coverage/
-.next/
-.nuxt/
-.svelte-kit/
-.turbo/
-.eslintcache
-.parcel-cache/
