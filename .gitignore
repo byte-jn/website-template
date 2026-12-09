@@ -1,36 +1,23 @@
 # ===== Sprache: html-css =====
 node_modules/
 dist/
-build/
 *.css.map
 *.js.map
 .sass-cache/
+.npmrc
 .vercel/
 .netlify/
 
 # ===== Allgemein: Geheimnisse (niemals committen) =====
 .env
 .env.*
-!.env.example
-!.env.sample
-!.env.template
 *.pem
 *.key
 *.p12
 *.pfx
-*.jks
-*.keystore
-*.crt
-*.cer
 id_rsa*
 id_ed25519*
-id_ecdsa*
-.netrc
-.npmrc
-.pypirc
-.git-credentials
 *.token
-.token
 token.txt
 tokens.json
 *_token
@@ -42,72 +29,38 @@ apikey*
 secret.*
 secrets.*
 credentials.*
-service-account*.json
 client_secret*.json
-auth.json
-*.kdbx
-.aws/
-.ssh/
-.gnupg/
 # Beispiel- und Vorlagedateien ohne echte Werte bleiben erlaubt
 !*.example
 !*.example.*
 !*.sample
 !*.template
 
-# ===== Allgemein: Cache =====
-.cache/
-*.cache
-cache/
-.eslintcache
-.stylelintcache
-.parcel-cache/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
 # ===== Allgemein: Temp und Backup =====
 tmp/
 temp/
-.tmp/
-.temp/
 *.tmp
 *.temp
 *.bak
-*.orig
-*.rej
 *.swp
-*.swo
 *~
 *.log
-logs/
 .DS_Store
 Thumbs.db
-ehthumbs.db
 desktop.ini
-
-# ===== Allgemein: Editor und Werkzeuge =====
-.vscode/*
-!.vscode/extensions.json
-!.vscode/settings.json
-.idea/
-*.iml
 .claude/settings.local.json
 .claude/worktrees/
-.worktrees/
 
 # ===== Sprache: javascript =====
 npm-debug.log*
-yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .pnpm-store/
-.yarn/cache/
-.yarn/install-state.gz
-out/
+build/
 coverage/
 .next/
 .nuxt/
 .svelte-kit/
 .turbo/
-*.tgz
+.eslintcache
+.parcel-cache/
